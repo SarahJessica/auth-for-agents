@@ -5,7 +5,10 @@ build/
 dist/
 wheels/
 *.egg-info
-.env
+.ipynb_checkpoints/
 
 # Virtual environments
 .venv
+
+# Secrets
+.env
